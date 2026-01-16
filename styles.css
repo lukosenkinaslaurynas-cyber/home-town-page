@@ -1,0 +1,92 @@
+body{
+    margin: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(to bottom, white, lightblue);
+    font-family: "Zalando Sans SemiExpanded", sans-serif;
+    
+        
+}
+
+/* -------------------------------------------------------------1st PART--------------------------------------------------------------------------------*/
+
+.header{
+    color: #E6ECEF;
+    background-image: url('./images/kaunas.jpg');
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+    height: 400px;    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.inner-border{
+    margin: 10px 0;
+    background: #0E2A33;
+    text-shadow: 0px 0px 4px black;
+    padding: 10px 18px;
+    box-shadow: inset 0 0 0 3px #6A89A7;
+    border-radius: 12px;
+         
+}
+
+/* -------------------------------------------------------------2nd PART--------------------------------------------------------------------------------*/
+.image-row{
+    margin-top: 40px;
+    
+}
+.image-container {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px; 
+    font-weight: bold;
+}
+
+.image-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    max-width: 250px; 
+    text-align: center; 
+    
+}
+
+.image-item img {
+    width: 250px;
+    height: 200px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 10px;
+}
+
+
+
+
+
+
+/* -------------------------------------------------------3rd part--------------------------------------------------------------------------------------*/
+
+
+.avatar{
+    width: 125px;
+    border-radius: 100px;
+}
+
+.card{
+    max-width: 600px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+    color: #2E2E2E;
+    border: 6px solid #0E2A33;
+    border-radius: 50px;
+    margin: 60px auto;
+}
